@@ -4,7 +4,7 @@ import os
 # warned it the storm had booked the whole street that morning.
 LINE = (
     "I held through a hundred drizzles, but nobody told me the storm had "
-    "booked the whole street, the gust had your 9 a.m. meeting, and "
+    "booked the whole street, the gust had your 9am meeting, and "
     "I was only ever rated for polite rain."
 )
 LIMIT = 200
